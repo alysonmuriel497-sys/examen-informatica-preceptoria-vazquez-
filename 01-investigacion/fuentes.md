@@ -13,7 +13,7 @@ Marco normativo de la convivencia escolar y rol del preceptor (puntos de partida
 Marco normativo verificado
 Ley 26.892 (2013). Fija las bases para promover la convivencia y abordar la conflictividad en instituciones educativas de todos los niveles y modalidades. Sus principios son estos:
 
-Rechaza toda forma de hostigamiento y violencia entre integrantes de la comunidad educativa, incluidas las que ocurren en entornos virtuales y otras tecnologías de la información y comunicación.
+Rechaza toda forma de hostigamiento y violencia entre integrantes de la comunidad educativa, incluidas las que ocurren en entornos virtuales y otras tecnologías de la información y            Acoso y burlas en grupos de mensajería entre adolescentes: señales de alerta y cómo se aborda desde la escuela.comunicación.
 
 Prioriza el diálogo y la resolución no violenta de conflictos.
 
@@ -56,31 +56,89 @@ Registrar los hechos de forma objetiva, con fechas y capturas aportadas, y comun
 
 Dar intervención al equipo de orientación y, si corresponde, a las familias.
 
-Evitar medidas que excluyan al estudiante de la escuela, porque la norma las prohíbe.
 
-Acciones para proponer
-Prevención
-
-Trabajar en tutoría o en el aula los acuerdos de convivencia del curso, incluidas las normas del grupo de mensajería.
-
-Organizar talleres sobre ciudadanía digital y respeto, en línea con el rechazo al hostigamiento en entornos virtuales.
-
-Hacer que el curso participe en la construcción de las reglas, como piden la ley y la resolución.
-
-Abordaje
-
-Proponer una instancia de diálogo mediado para reconocer el daño, no un castigo.
-
-Si el grupo incluye a los afectados, acordar con el curso cómo seguirá usándose o si se reemplaza.
-
-Plantear acciones de reparación acordes con el sentido formativo de las sanciones.
-
-Hacer seguimiento posterior con el equipo de orientación y las familias.
 
 ## Búsqueda 2
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:**Acoso y burlas en grupos de mensajería entre adolescentes: señales de alerta y cómo se aborda desde la escuela.
+- **Dato obtenido:**Las burlas en un grupo de mensajería entre adolescentes son ciberacoso cuando se sostienen en el tiempo, y la escuela puede y debe intervenir aunque ocurran fuera del horario o del edificio escolar. Se detectan por cambios en la conducta de quien las sufre. Se abordan con escucha, protección, registro, aviso a directivos y al equipo de orientación, y trabajo pedagógico con el grupo.
+
+Señales de alerta
+En quien recibe las burlas
+
+Se aísla, evita los recreos, falta seguido o le cuesta concentrarse.
+
+Está triste, irritable o ansioso, le teme a revisar el teléfono o se preocupa de más por lo que dicen sus compañeros.
+
+Rechaza ir a clase, tiene ansiedad o baja el rendimiento.
+
+Cierra la pantalla cuando alguien se acerca, mira el celular con tensión o duerme mal.
+
+Dentro de la escuela, evita ciertos lugares o clases y sus calificaciones bajan de golpe.
+
+En el grupo
+
+Los conflictos digitales empiezan a trasladarse al aula.
+
+Aparece exclusión, y también mensajes "graciosos" que dejan tensa a la persona señalada.
+
+Una sola señal no prueba nada. Importa que se mantengan en el tiempo y que haya cambios de comportamiento.
+
+Cómo se aborda desde la escuela
+La guía de actuación docente del Ministerio Público de la provincia de Buenos Aires propone este orden:
+
+Priorizar el diálogo y la escucha por encima de cualquier otra función, con espacio para que el adolescente cuente lo que le pasa a su modo y a su tiempo.
+
+Evaluar si hay riesgo inminente.
+
+Si no lo hay, avisar a directivos y al equipo de orientación y notificar a los adultos responsables.
+
+Considerar una intervención preventiva con todo el grupo.
+
+Otras guías oficiales coinciden y agregan más pasos:
+
+La guía de Córdoba recomienda dialogar resguardando la privacidad e invita a evitar el careo entre los involucrados.
+
+El protocolo de Ciudad de Buenos Aires pide un registro escrito de la situación, con las intervenciones realizadas y lo dicho por los estudiantes, y la intervención de los equipos técnicos.
+
+Para hostigamientos iniciales sin indicadores de riesgo grave, Amnistía propone adoptar medidas inmediatas para proteger a la persona afectada y evitar que el daño continúe. Propone también trabajar con los estudiantes involucrados, hacer un abordaje pedagógico con el grupo y comunicarse con las familias cuando corresponda.
+
+Se sugiere habilitar canales confidenciales para que los estudiantes denuncien exclusiones o agresiones.
+
+Si la familia aporta pruebas, conviene pedirle capturas de pantalla de los mensajes y llevarlas a la dirección. La Defensoría aclara que los grupos de WhatsApp armados por las familias son espacios externos y la escuela no responde por lo que allí se dice. Esa aclaración no aplica a un grupo de estudiantes del curso.
+
+Cómo hacer el registro de las evidencias digitales
+Qué decir en la entrevista individual con el alumno
+Cómo plantear el taller de prevención con el grupo
 
 ## Búsqueda 3
-- **Pregunta que hice:**
+- **Pregunta que hice:**Estrategias de prevención y de comunicación escuela–familia sobre el uso responsable de celulares y redes.
 - **Dato obtenido:**
+
+La prevención funciona mejor cuando la escuela fija reglas claras con la comunidad y las familias participan, no solo reciben avisos. Las guías provinciales que encontré (Santa Fe, Córdoba, Ciudad de Buenos Aires, Río Negro) coinciden en esto. No son normativa de Misiones.
+
+Estrategias de prevención en la escuela
+Reglas de uso del celular dentro del acuerdo de convivencia. Córdoba plantea tratar el uso de celulares en el marco de los acuerdos escolares de convivencia. Propone que la escuela construya con los estudiantes una "ciudadanía digital" basada en la responsabilidad, la solidaridad y el respeto. Río Negro retomó los acuerdos de convivencia en sus jornadas Escuela + Familia para tratar el celular.
+
+Normas claras de uso. La guía de Córdoba recomienda definir en qué momentos y espacios se puede usar el celular y silenciar las notificaciones que no sean educativas.
+
+Regulación del dispositivo en la jornada. La Ciudad de Buenos Aires permite que la escuela exija que los celulares estén guardados y apagados durante toda la jornada. Santa Fe indica que las familias deciden si el estudiante lleva celular, pero este no se usa en clase ni en los recreos.
+
+Contenidos con estudiantes. La guía cordobesa propone hablar sobre las presiones sociales, los estereotipos, el acceso a contenido inapropiado y el equilibrio en el tiempo de uso. Faro Digital ofrece talleres sobre ciberbullying, grooming y privacidad.
+
+Semana de la Convivencia Digital. La Provincia de Buenos Aires organiza actividades de reflexión y diálogo sobre el uso responsable de las tecnologías, con prevención del ciberacoso.
+
+Capacitación docente. Sensibilizar a docentes y padres sobre el cuidado en las redes es otra línea recomendada.
+
+Comunicación escuela–familia
+Informar las pautas. Es fundamental comunicar a las familias las condiciones para ingresar con celulares al establecimiento.
+
+Carta de compromiso. Santa Fe pide a las familias conocer las pautas y participar en las instancias que ofrezca la escuela. Pide también fomentar el diálogo en casa sobre el uso seguro y colaborar en el abordaje de las situaciones de uso inadecuado. Además, deben firmar una carta de compromiso al inicio del ciclo lectivo.
+
+Talleres para familias. Faro Digital ofrece uno de convivencia digital, con estrategias de prevención, detección y gestión de casos de ciberbullying y grooming. Destaca la importancia de acuerdos de convivencia en el hogar.
+
+Acuerdos entre familias. Ciudad de Buenos Aires promueve compromisos entre familias para fomentar vínculos saludables y normas de convivencia digital. Incluye una iniciativa para postergar el primer celular inteligente hasta el inicio de la secundaria.
+
+Canales alternativos. Una guía recomienda tener canales gratuitos de comunicación entre la familia y la escuela. Así, ante un conflicto o una emergencia, los estudiantes acuden a los adultos referentes de la escuela y estos avisan a la familia si hace falta.
+
+Un matiz sobre el rol de la escuela
+Hay un debate sobre quién orienta el uso del celular. Terigi, citada por Infobae, sostiene que las orientaciones sobre el uso adecuado del celular deben darlas las familias. Por eso conviene que la escuela regule su espacio y convoque a las familias a asumir su parte, sin reemplazarlas.
