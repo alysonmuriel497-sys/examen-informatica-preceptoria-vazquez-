@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:**https://gamma.app/docs/Seguimiento-de-asistencia-en-2-B-3jp6tpannznsp2k
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
